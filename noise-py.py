@@ -40,8 +40,7 @@ def main():
         assert-1<=o<=1
         # Different seeds = different noise
         pn2=PerlinNoise(99)
-        # different seeds produce different permutation tables
-assert pn.p[:10]!=pn2.p[:10]
+        assert pn.p[:10]!=pn2.p[:10]
         print("All tests passed!")
     else:
         pn=PerlinNoise()
